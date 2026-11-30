@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-toc-depth
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-toc-depth social card: the extension name and the \"filter\" badge over the line \"Fine-grained control over your table of contents depth\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-toc-depth: the name over the line 'Set the table of contents depth for each heading.', with the type filter under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-toc-depth social card: the extension name and the \"filter\" badge over the line \"Fine-grained control over your table of contents depth\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-toc-depth: the name over the line 'Set the table of contents depth for each heading.', with the type filter under a thin line."
   # The pages live under docs/, so the "Edit this page" action needs the
   # subdirectory; without it the link points at a path that does not exist.
   repo-subdir: docs
