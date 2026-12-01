@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.7.3 (2026-12-01)
+
 - build: Update the vendored Lua modules to 2.15.0 and the schema module to 2.5.0.
 - refactor: Check each heading as an element, so its classes and identifier take part in the schema lookup.
 

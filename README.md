@@ -7,7 +7,7 @@ Quarto's own `toc-depth` is one number for the whole document; this makes it per
 ## Installation
 
 ```bash
-quarto add mcanouil/quarto-toc-depth@0.7.2
+quarto add mcanouil/quarto-toc-depth@0.7.3
 ```
 
 This will install the extension under the `_extensions` subdirectory.
