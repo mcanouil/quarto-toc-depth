@@ -13,6 +13,18 @@ quarto add mcanouil/quarto-toc-depth@0.7.3
 This will install the extension under the `_extensions` subdirectory.
 If you're using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.toc-depth` in the front matter of a page.
+The extension then leaves that page as it is.
+Headings keep every attribute, and the table of contents is not changed.
+
+```yaml
+extensions:
+  toc-depth:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-toc-depth/>: the attribute, the document default, how the cascade and its overrides work, the interaction with Quarto's own `toc-depth`, and per-format support.

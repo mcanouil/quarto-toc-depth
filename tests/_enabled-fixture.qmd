@@ -1,0 +1,15 @@
+---
+title: "Enabled fixture"
+format:
+  html:
+    toc: true
+    toc-depth: 5
+filters:
+  - toc-depth
+---
+
+## Parent {toc-depth=1}
+
+### Hidden child
+
+Body text.
