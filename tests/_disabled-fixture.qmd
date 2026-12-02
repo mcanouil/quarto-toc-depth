@@ -1,0 +1,18 @@
+---
+title: "Disabled fixture"
+format:
+  html:
+    toc: true
+    toc-depth: 5
+filters:
+  - toc-depth
+extensions:
+  toc-depth:
+    enabled: false
+---
+
+## Parent {toc-depth=1}
+
+### Hidden child
+
+Body text.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- feat: Add the `enabled` switch. (#45)
+
 ## 0.7.3 (2026-12-01)
 
 - build: Update the vendored Lua modules to 2.15.0 and the schema module to 2.5.0.

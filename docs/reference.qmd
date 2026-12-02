@@ -45,6 +45,7 @@ extensions:
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
+| `enabled` | boolean | `true` | Set to `false` to switch the extension off for a page. |
 | `default` | non-negative integer | | Applied to a heading with no explicit `toc-depth` that no other heading's depth already covers. |
 
 : Document and project options. {.striped .hover tbl-colwidths="[15,22,12,51]"}
