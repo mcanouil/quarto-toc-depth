@@ -1,0 +1,18 @@
+---
+title: "Contents by heading"
+format:
+  html:
+    output-file: toc-depth.html
+    toc: true
+    toc-depth: 5
+    number-sections: true
+    theme:
+      light: cosmo
+      dark: darkly
+    respect-user-color-scheme: true
+    embed-resources: true
+filters:
+  - toc-depth
+---
+
+{{< include _body.qmd >}}

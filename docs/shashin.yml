@@ -1,0 +1,45 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-toc-depth"
+inputs:
+  - _samples
+  - ../_extensions/toc-depth
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: toc-depth-html-light
+    source: _output/toc-depth.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: toc-depth-html-dark
+    source: _output/toc-depth.html
+    kind: html
+    scheme: dark
+    viewport: {width: 1280, height: 800}
+  - name: toc-depth-typst-1
+    source: _output/toc-depth-typst.pdf
+    kind: pdf
+    target: "1"
+  - name: toc-depth-typst-2
+    source: _output/toc-depth-typst.pdf
+    kind: pdf
+    target: "2"
+  - name: toc-depth-docx-1
+    source: _output/toc-depth-docx.docx
+    kind: docx
+    target: "1"
+  - name: toc-plain-html-light
+    source: _output/toc-plain.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: toc-plain-typst-1
+    source: _output/toc-plain-typst.pdf
+    kind: pdf
+    target: "1"
+  - name: toc-plain-docx-1
+    source: _output/toc-plain-docx.docx
+    kind: docx
+    target: "1"
