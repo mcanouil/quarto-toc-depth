@@ -1,0 +1,39 @@
+Compare the contents with the headings in it.
+
+## Listed in full
+
+### A subsection, listed
+
+No attribute, so Quarto lists it.
+
+## Listed without its subsections {toc-depth=1}
+
+The heading is in the contents.
+The one below it is not.
+
+### Hidden by the parent
+
+Inherited from the cascade.
+
+## Overriding the cascade {toc-depth=1}
+
+### Widened again {toc-depth=2}
+
+A heading with its own attribute takes over the cascade for its subtree.
+
+#### Listed because of the override
+
+Present in the contents.
+
+## Out of the contents entirely {toc-depth=0}
+
+Absent from the contents, and unnumbered.
+Its subsections go with it.
+
+### Also absent
+
+Inherited from the heading above.
+
+## Notes
+
+The depth is counted from the heading that carries it.

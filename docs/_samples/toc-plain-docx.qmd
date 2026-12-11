@@ -1,0 +1,9 @@
+---
+title: "Contents without the extension"
+format:
+  docx:
+    output-file: toc-plain-docx
+    number-sections: true
+---
+
+{{< include _body.qmd >}}

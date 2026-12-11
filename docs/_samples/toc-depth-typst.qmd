@@ -1,0 +1,13 @@
+---
+title: "Contents by heading"
+format:
+  typst:
+    output-file: toc-depth-typst
+    toc: true
+    toc-depth: 5
+    number-sections: true
+filters:
+  - toc-depth
+---
+
+{{< include _body.qmd >}}

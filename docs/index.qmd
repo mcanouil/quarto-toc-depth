@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -67,6 +68,51 @@ Set it to two and every fourth-level heading disappears, including the ones wort
 
 `toc-depth` makes it per heading.
 An appendix can be listed without its subsections, a reference section can be listed in full, and a changelog can be left out of the contents entirely, all in one document.
+
+## See it in each format
+
+One document with a few headings that carry `toc-depth`, and the same document without the extension.
+The contents list the headings that the attribute keeps, and the hidden ones also lose their number.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=3}
+
+![With the extension, light scheme](assets/gallery/toc-depth-html-light.png){group="html" fig-alt="A page with a numbered contents list in the side margin that lists only the headings the extension keeps." width="1280" height="800" loading="lazy"}
+
+![With the extension, dark scheme](assets/gallery/toc-depth-html-dark.png){group="html" fig-alt="The same page on a dark theme, with the same shorter contents list." width="1280" height="800" loading="lazy"}
+
+![Without the extension](assets/gallery/toc-plain-html-light.png){group="html" fig-alt="The same page without the extension, where the contents list also holds the subsections the extension hides." width="1280" height="800" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=3}
+
+![With the extension, first page](assets/gallery/toc-depth-typst-1.png){group="typst" fig-alt="A Typst page with a title and a contents list that skips the hidden subsections." width="935" height="1210" loading="lazy"}
+
+![With the extension, second page](assets/gallery/toc-depth-typst-2.png){group="typst" fig-alt="The next Typst page, with the last numbered heading and the notes." width="935" height="1210" loading="lazy"}
+
+![Without the extension](assets/gallery/toc-plain-typst-1.png){group="typst" fig-alt="The same first page without the extension, with a longer contents list that holds every heading." width="935" height="1210" loading="lazy"}
+
+:::
+
+## Word
+
+Word builds its contents list when the file is opened, so these pages show the numbering only.
+
+::: {layout-ncol=2}
+
+![With the extension](assets/gallery/toc-depth-docx-1.png){group="docx" fig-alt="A Word page with numbered headings, where the headings that the extension hides have no number." width="935" height="1210" loading="lazy"}
+
+![Without the extension](assets/gallery/toc-plain-docx-1.png){group="docx" fig-alt="The same page without the extension, where every heading has a number." width="935" height="1210" loading="lazy"}
+
+:::
+
+:::
 
 ## Quick start
 

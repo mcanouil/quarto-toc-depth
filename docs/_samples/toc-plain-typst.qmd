@@ -1,0 +1,11 @@
+---
+title: "Contents without the extension"
+format:
+  typst:
+    output-file: toc-plain-typst
+    toc: true
+    toc-depth: 5
+    number-sections: true
+---
+
+{{< include _body.qmd >}}
