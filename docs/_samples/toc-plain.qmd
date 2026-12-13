@@ -5,6 +5,7 @@ format:
     output-file: toc-plain.html
     toc: true
     toc-depth: 5
+    toc-expand: true
     number-sections: true
     theme:
       light: cosmo

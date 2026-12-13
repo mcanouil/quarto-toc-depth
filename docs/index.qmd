@@ -78,23 +78,19 @@ The contents list the headings that the attribute keeps, and the hidden ones als
 
 ## HTML
 
-::: {layout-ncol=3}
+::: {layout-ncol=2}
 
-![With the extension, light scheme](assets/gallery/toc-depth-html-light.png){group="html" fig-alt="A page with a numbered contents list in the side margin that lists only the headings the extension keeps." width="1280" height="800" loading="lazy"}
+![With the extension](assets/gallery/toc-depth-html-light.png){group="html" fig-alt="A web page whose contents list in the side margin holds 1, 1.1, 2, 3, 3.1, 3.1.1 and 4 Notes. In the text, the heading Hidden by the parent has no number." width="1024" height="800" loading="lazy"}
 
-![With the extension, dark scheme](assets/gallery/toc-depth-html-dark.png){group="html" fig-alt="The same page on a dark theme, with the same shorter contents list." width="1280" height="800" loading="lazy"}
-
-![Without the extension](assets/gallery/toc-plain-html-light.png){group="html" fig-alt="The same page without the extension, where the contents list also holds the subsections the extension hides." width="1280" height="800" loading="lazy"}
+![Without the extension](assets/gallery/toc-plain-html-light.png){group="html" fig-alt="The same page without the extension. Its contents list also holds 2.1 Hidden by the parent, 4 Out of the contents entirely and 4.1 Also absent, so Notes becomes 5." width="1024" height="800" loading="lazy"}
 
 :::
 
 ## Typst
 
-::: {layout-ncol=3}
+::: {layout-ncol=2}
 
-![With the extension, first page](assets/gallery/toc-depth-typst-1.png){group="typst" fig-alt="A Typst page with a title and a contents list that skips the hidden subsections." width="935" height="1210" loading="lazy"}
-
-![With the extension, second page](assets/gallery/toc-depth-typst-2.png){group="typst" fig-alt="The next Typst page, with the last numbered heading and the notes." width="935" height="1210" loading="lazy"}
+![With the extension](assets/gallery/toc-depth-typst-1.png){group="typst" fig-alt="A Typst page with a title and a contents list that skips the hidden subsections." width="935" height="1210" loading="lazy"}
 
 ![Without the extension](assets/gallery/toc-plain-typst-1.png){group="typst" fig-alt="The same first page without the extension, with a longer contents list that holds every heading." width="935" height="1210" loading="lazy"}
 
