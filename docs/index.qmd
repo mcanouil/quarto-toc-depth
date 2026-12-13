@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -67,6 +68,47 @@ Set it to two and every fourth-level heading disappears, including the ones wort
 
 `toc-depth` makes it per heading.
 An appendix can be listed without its subsections, a reference section can be listed in full, and a changelog can be left out of the contents entirely, all in one document.
+
+## HTML, Typst and Word output
+
+One document with a few headings that carry `toc-depth`, and the same document without the extension.
+The contents list the headings that the attribute keeps, and the hidden ones also lose their number.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=2}
+
+![With the extension](assets/gallery/toc-depth-html-light.png){group="html" fig-alt="A web page whose contents list in the side margin holds 1, 1.1, 2, 3, 3.1, 3.1.1 and 4 Notes. In the text, the heading Hidden by the parent has no number." width="1024" height="800" loading="lazy"}
+
+![Without the extension](assets/gallery/toc-plain-html-light.png){group="html" fig-alt="The same page without the extension. Its contents list also holds 2.1 Hidden by the parent, 4 Out of the contents entirely and 4.1 Also absent, so Notes becomes 5." width="1024" height="800" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=2}
+
+![With the extension](assets/gallery/toc-depth-typst-1.png){group="typst" fig-alt="A Typst page whose contents list has seven entries. It skips Hidden by the parent and Out of the contents entirely, and both headings have no number in the text." width="935" height="1210" loading="lazy"}
+
+![Without the extension](assets/gallery/toc-plain-typst-1.png){group="typst" fig-alt="The same Typst page without the extension, whose contents list has ten entries, including 2.1 Hidden by the parent, 4 Out of the contents entirely and 4.1 Also absent." width="935" height="1210" loading="lazy"}
+
+:::
+
+## Word
+
+Word builds its contents list when the file is opened, so these pages show the numbering only.
+
+::: {layout-ncol=2}
+
+![With the extension](assets/gallery/toc-depth-docx-1.png){group="docx" fig-alt="A Word page where the headings Hidden by the parent, Out of the contents entirely and Also absent have no number, and Notes is number 4." width="935" height="1210" loading="lazy"}
+
+![Without the extension](assets/gallery/toc-plain-docx-1.png){group="docx" fig-alt="The same Word page without the extension, where every heading has a number and Notes is number 5." width="935" height="1210" loading="lazy"}
+
+:::
+
+:::
 
 ## Quick start
 

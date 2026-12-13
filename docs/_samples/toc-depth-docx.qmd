@@ -1,0 +1,11 @@
+---
+title: "Contents by heading"
+format:
+  docx:
+    output-file: toc-depth-docx
+    number-sections: true
+filters:
+  - toc-depth
+---
+
+{{< include _body.qmd >}}
