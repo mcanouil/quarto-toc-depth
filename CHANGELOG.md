@@ -3,7 +3,7 @@
 ## Unreleased
 
 - fix: Remove the `toc-depth` attribute from the headings in the output.
-- docs: Correct how the reference describes a fractional `toc-depth`, and say that a hidden heading is also unnumbered.
+- docs: Say in the reference that `toc-depth` takes a whole number, and say that a hidden heading is also unnumbered.
 
 ## 0.8.0 (2026-12-02)
 

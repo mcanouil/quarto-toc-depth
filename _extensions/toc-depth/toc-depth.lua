@@ -109,8 +109,7 @@ end
 
 --- Process a header element to apply toc-depth filtering
 --- @param elem table Pandoc Header element with properties: level, attributes, classes
---- @return table|nil The modified header element or nil if no changes needed
---- The `toc-depth` attribute is removed from the returned header.
+--- @return table The header element, without its `toc-depth` attribute
 --- @description This function handles two scenarios:
 --- 1. If the header has a toc-depth attribute, it becomes a "parent" and sets the reference
 --- 2. If we're processing children of a parent header, it applies the toc-depth rules
@@ -119,9 +118,7 @@ end
 local function process_header(elem)
   local toc_depth = get_toc_depth_from_attributes(checker:element(elem))
 
-  -- The attribute is an instruction to the filter, so no output keeps it, also
-  -- when the schema rejected its value.
-  local has_attribute = elem.attributes['toc-depth'] ~= nil
+  -- No output keeps the attribute, also when the schema rejected its value.
   elem.attributes['toc-depth'] = nil
 
   if is_parent and not toc_depth and elem.level <= reference_level then
@@ -141,21 +138,15 @@ local function process_header(elem)
       add_class(elem.classes, 'unlisted')
       add_class(elem.classes, 'unnumbered')
     end
-    return elem
-  end
-
-  if is_parent then
-    if elem.level > reference_level then
-      local relative_depth = elem.level - reference_level
-      if relative_depth >= current_toc_depth then
-        add_class(elem.classes, 'unlisted')
-        add_class(elem.classes, 'unnumbered')
-      end
-      return elem
+  elseif is_parent and elem.level > reference_level then
+    local relative_depth = elem.level - reference_level
+    if relative_depth >= current_toc_depth then
+      add_class(elem.classes, 'unlisted')
+      add_class(elem.classes, 'unnumbered')
     end
   end
 
-  return has_attribute and elem or nil
+  return elem
 end
 
 --- Pandoc filter configuration

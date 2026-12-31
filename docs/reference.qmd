@@ -100,13 +100,11 @@ Raise the document option when a heading attribute asks for more than it allows.
 
 | Rule | On failure |
 | --- | --- |
-| The attribute is a number. | Warns, and the heading is treated as carrying no attribute. |
-| `default` is a number. | Warns, and the document default is left unset. |
+| The attribute is a whole number. | Warns, and the heading is treated as carrying no attribute. |
+| `default` is a whole number. | Warns, and the document default is left unset. |
 | The value is not negative. | Warns, and the value is clamped to `0`. |
 
 : Validation rules. {.striped .hover tbl-colwidths="[38,62]"}
-
-A fraction is reported and ignored, and the heading is treated as carrying no attribute.
 
 ## Format support
 
@@ -125,5 +123,5 @@ The filter sets Pandoc's `unlisted` and `unnumbered` classes on headings, which 
 ## Limitations
 
 - The extension controls what the contents list, not how it is laid out.
-- Every heading that a depth hides is also unnumbered, so with `number-sections` it has no number. The extension sets the two together and offers no way to separate them.
+- A hidden heading has no number with `number-sections`: the extension sets `unlisted` and `unnumbered` together and offers no way to separate them.
 - Word honours the numbering but not the contents: the file carries a field, and Word fills it in from the heading styles, which `unlisted` leaves alone.
