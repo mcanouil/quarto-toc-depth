@@ -3,6 +3,7 @@
 ## Unreleased
 
 - fix: Remove the `toc-depth` attribute from the headings in the output. (#49)
+- fix: A wrong option no longer stops a Quarto 2 build. Both versions now show a warning and write the page.
 - docs: Say in the reference that `toc-depth` takes a whole number, and say that a hidden heading is also unnumbered. (#49)
 
 ## 0.8.0 (2026-12-02)
