@@ -35,6 +35,8 @@ The depth is relative to the heading that carries it.
 
 : What each value does. {.striped .hover tbl-colwidths="[10,40,50]"}
 
+Every heading that a depth hides from the contents is also unnumbered, whatever the value.
+
 ## The document default
 
 ```yaml
@@ -98,13 +100,11 @@ Raise the document option when a heading attribute asks for more than it allows.
 
 | Rule | On failure |
 | --- | --- |
-| The attribute is a number. | Warns, and the heading is treated as carrying no attribute. |
-| `default` is a number. | Warns, and the document default is left unset. |
+| The attribute is a whole number. | Warns, and the heading is treated as carrying no attribute. |
+| `default` is a whole number. | Warns, and the document default is left unset. |
 | The value is not negative. | Warns, and the value is clamped to `0`. |
 
 : Validation rules. {.striped .hover tbl-colwidths="[38,62]"}
-
-A fractional value is accepted as written and compared against whole levels, so `2.5` does what `3` does.
 
 ## Format support
 
@@ -123,5 +123,5 @@ The filter sets Pandoc's `unlisted` and `unnumbered` classes on headings, which 
 ## Limitations
 
 - The extension controls what the contents list, not how it is laid out.
-- `toc-depth=0` also unnumbers the heading. The two go together in Pandoc's model and cannot be separated here.
+- A hidden heading has no number with `number-sections`: the extension sets `unlisted` and `unnumbered` together and offers no way to separate them.
 - Word honours the numbering but not the contents: the file carries a field, and Word fills it in from the heading styles, which `unlisted` leaves alone.

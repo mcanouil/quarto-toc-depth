@@ -1,0 +1,27 @@
+---
+title: "Attribute fixture"
+toc: true
+toc-depth: 5
+format:
+  html: default
+  revealjs:
+    output-file: _attribute-fixture-revealjs.html
+filters:
+  - toc-depth
+---
+
+## Rejected {toc-depth=1.5}
+
+Body text.
+
+## Outer {toc-depth=2}
+
+### Inner rejected {toc-depth=1.5}
+
+Body text.
+
+## Slide
+
+### Nested heading {toc-depth=0}
+
+Body text.
