@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- fix: Remove the `toc-depth` attribute from the headings in the output.
+- docs: Correct how the reference describes a fractional `toc-depth`, and say that a hidden heading is also unnumbered.
+
 ## 0.8.0 (2026-12-02)
 
 - feat: Add the `enabled` switch. (#45)

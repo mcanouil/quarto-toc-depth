@@ -1,0 +1,34 @@
+---
+title: "Cascade fixture"
+number-sections: true
+toc: true
+toc-depth: 5
+format:
+  html: default
+  latex: default
+  typst:
+    keep-typ: true
+filters:
+  - toc-depth
+extensions:
+  toc-depth:
+    default: 1
+---
+
+# Parent {toc-depth=1}
+
+## Child A
+
+## Child B {toc-depth=3}
+
+### Grandchild B1
+
+## Child C
+
+# Zero {toc-depth=0}
+
+## Zero child
+
+# Defaulted
+
+## Defaulted child
