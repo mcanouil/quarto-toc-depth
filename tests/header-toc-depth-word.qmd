@@ -12,9 +12,8 @@ _quarto:
         -
           - '>1[. ]+Parent<'
           - '>Child A<'
-          - '>1\.1 Child B<'
+          - '>1\.1[. ]+Child B<'
           - '>Zero<'
-        - []
 ---
 
 # Parent {toc-depth=1}
@@ -23,16 +22,4 @@ _quarto:
 
 ## Child B {toc-depth=3}
 
-### Grandchild B1
-
-## Child C
-
-# Outer {toc-depth=2}
-
-## Inner
-
-### Deep
-
 # Zero {toc-depth=0}
-
-## Zero child

@@ -2,7 +2,6 @@
 title: "Header toc-depth"
 number-sections: true
 toc: true
-toc-depth: 5
 format:
   html: default
   revealjs:
@@ -17,21 +16,21 @@ _quarto:
     html:
       ensureFileRegexMatches:
         -
-          - 'data-scroll-target="#parent"'
-          - 'data-scroll-target="#child-b"'
-          - 'data-scroll-target="#grandchild-b1"'
-          - 'data-scroll-target="#child-c"'
-          - 'data-scroll-target="#outer"'
-          - 'data-scroll-target="#inner"'
+          - 'href="#parent"'
+          - 'href="#child-b"'
+          - 'href="#grandchild-b1"'
+          - 'href="#child-c"'
+          - 'href="#outer"'
+          - 'href="#inner"'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Child A<'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Deep<'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Zero<'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Zero child<'
         -
-          - 'data-scroll-target="#child-a"'
-          - 'data-scroll-target="#deep"'
-          - 'data-scroll-target="#zero"'
-          - 'data-scroll-target="#zero-child"'
+          - 'href="#child-a"'
+          - 'href="#deep"'
+          - 'href="#zero"'
+          - 'href="#zero-child"'
           - 'toc-depth="'
     revealjs:
       ensureFileRegexMatches:
@@ -62,7 +61,6 @@ _quarto:
           - '\\subsubsection\*\{Deep\}'
           - '\\section\*\{Zero\}'
           - '\\subsection\*\{Zero child\}'
-        - []
     typst:
       ensureTypstFileRegexMatches:
         -
@@ -76,7 +74,6 @@ _quarto:
           - 'outlined:\s*false[^\[]*\[\s*Deep\s*\]'
           - 'outlined:\s*false[^\[]*\[\s*Zero\s*\]'
           - 'outlined:\s*false[^\[]*\[\s*Zero child\s*\]'
-        - []
 ---
 
 # Parent {toc-depth=1}

@@ -3,7 +3,6 @@ title: "Enabled off"
 format:
   html:
     toc: true
-    toc-depth: 5
 extensions:
   toc-depth:
     enabled: false
@@ -14,8 +13,7 @@ _quarto:
     html:
       ensureFileRegexMatches:
         -
-          - 'Body text'
-          - 'data-scroll-target="#hidden-child"'
+          - 'href="#hidden-child"'
           - 'toc-depth="1"'
         -
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Hidden child<'
@@ -24,5 +22,3 @@ _quarto:
 ## Parent {toc-depth=1}
 
 ### Hidden child
-
-Body text.

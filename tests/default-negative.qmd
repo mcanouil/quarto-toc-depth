@@ -3,7 +3,6 @@ title: "Default negative"
 format:
   html:
     toc: true
-    toc-depth: 5
 extensions:
   toc-depth:
     default: -1
@@ -19,14 +18,17 @@ _quarto:
           count: 1
       ensureFileRegexMatches:
         -
+          - 'href="#listed"'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Plain<'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Plain child<'
         -
-          - 'data-scroll-target="#plain"'
-          - 'data-scroll-target="#plain-child"'
+          - 'href="#plain"'
+          - 'href="#plain-child"'
           - 'toc-depth="'
 ---
 
 ## Plain
 
 ### Plain child
+
+## Listed {toc-depth=1}

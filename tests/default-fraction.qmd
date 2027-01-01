@@ -3,7 +3,6 @@ title: "Default fraction"
 format:
   html:
     toc: true
-    toc-depth: 5
 extensions:
   toc-depth:
     default: 1.5
@@ -19,8 +18,8 @@ _quarto:
           count: 1
       ensureFileRegexMatches:
         -
-          - 'data-scroll-target="#plain"'
-          - 'data-scroll-target="#plain-child"'
+          - 'href="#plain"'
+          - 'href="#plain-child"'
         -
           - 'toc-depth="'
 ---

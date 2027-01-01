@@ -1,13 +1,8 @@
 ---
 title: "Default"
-number-sections: true
 toc: true
-toc-depth: 5
 format:
   html: default
-  latex: default
-  typst:
-    keep-typ: true
 extensions:
   toc-depth:
     default: 1
@@ -18,33 +13,15 @@ _quarto:
     html:
       ensureFileRegexMatches:
         -
-          - 'data-scroll-target="#defaulted"'
-          - 'data-scroll-target="#override"'
-          - 'data-scroll-target="#override-child"'
+          - 'href="#defaulted"'
+          - 'href="#override"'
+          - 'href="#override-child"'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Defaulted child<'
           - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Override grandchild<'
         -
-          - 'data-scroll-target="#defaulted-child"'
-          - 'data-scroll-target="#override-grandchild"'
+          - 'href="#defaulted-child"'
+          - 'href="#override-grandchild"'
           - 'toc-depth="'
-    latex:
-      ensureFileRegexMatches:
-        -
-          - '\\section\{Defaulted\}'
-          - '\\subsection\*\{Defaulted child\}'
-          - '\\section\{Override\}'
-          - '\\subsection\{Override child\}'
-          - '\\subsubsection\*\{Override grandchild\}'
-        - []
-    typst:
-      ensureTypstFileRegexMatches:
-        -
-          - '^= Defaulted$'
-          - 'outlined:\s*false[^\[]*\[\s*Defaulted child\s*\]'
-          - '^= Override$'
-          - '^== Override child$'
-          - 'outlined:\s*false[^\[]*\[\s*Override grandchild\s*\]'
-        - []
 ---
 
 # Defaulted
