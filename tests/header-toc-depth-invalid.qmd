@@ -1,0 +1,72 @@
+---
+title: "Invalid header toc-depth"
+toc: true
+toc-depth: 5
+format:
+  html: default
+  revealjs:
+    output-file: header-toc-depth-invalid-revealjs.html
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'Header\.toc-depth: must be of type "integer"'
+          count: 2
+        - level: WARN
+          regex: 'Header\.toc-depth: must be at least 0, got -1'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - 'data-scroll-target="#fraction"'
+          - 'data-scroll-target="#fraction-child"'
+          - 'data-scroll-target="#outer"'
+          - 'data-scroll-target="#inner-fraction"'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Inner child<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Negative<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Negative child<'
+        -
+          - 'data-scroll-target="#inner-child"'
+          - 'data-scroll-target="#negative"'
+          - 'data-scroll-target="#negative-child"'
+          - 'toc-depth="'
+    revealjs:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'Header\.toc-depth: must be of type "integer"'
+          count: 2
+        - level: WARN
+          regex: 'Header\.toc-depth: must be at least 0, got -1'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - 'href="#/fraction"'
+          - 'href="#/fraction-child"'
+          - 'href="#/outer"'
+          - 'href="#/inner-fraction"'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Inner child<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Negative child<'
+        -
+          - 'href="#/inner-child"'
+          - 'href="#/negative"'
+          - 'href="#/negative-child"'
+          - 'toc-depth="'
+---
+
+## Fraction {toc-depth=1.5}
+
+### Fraction child
+
+## Outer {toc-depth=2}
+
+### Inner fraction {toc-depth=1.5}
+
+#### Inner child
+
+## Negative {toc-depth=-1}
+
+### Negative child

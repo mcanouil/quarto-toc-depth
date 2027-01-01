@@ -1,0 +1,100 @@
+---
+title: "Header toc-depth"
+number-sections: true
+toc: true
+toc-depth: 5
+format:
+  html: default
+  revealjs:
+    output-file: header-toc-depth-revealjs.html
+  latex: default
+  typst:
+    keep-typ: true
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      ensureFileRegexMatches:
+        -
+          - 'data-scroll-target="#parent"'
+          - 'data-scroll-target="#child-b"'
+          - 'data-scroll-target="#grandchild-b1"'
+          - 'data-scroll-target="#child-c"'
+          - 'data-scroll-target="#outer"'
+          - 'data-scroll-target="#inner"'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Child A<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Deep<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Zero<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Zero child<'
+        -
+          - 'data-scroll-target="#child-a"'
+          - 'data-scroll-target="#deep"'
+          - 'data-scroll-target="#zero"'
+          - 'data-scroll-target="#zero-child"'
+          - 'toc-depth="'
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - 'href="#/parent"'
+          - 'href="#/child-b"'
+          - 'href="#/grandchild-b1"'
+          - 'href="#/child-c"'
+          - 'href="#/outer"'
+          - 'href="#/inner"'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Deep<'
+        -
+          - 'href="#/child-a"'
+          - 'href="#/deep"'
+          - 'href="#/zero"'
+          - 'href="#/zero-child"'
+          - 'toc-depth="'
+    latex:
+      ensureFileRegexMatches:
+        -
+          - '\\section\{Parent\}'
+          - '\\subsection\*\{Child A\}'
+          - '\\subsection\{Child B\}'
+          - '\\subsubsection\{Grandchild B1\}'
+          - '\\subsection\{Child C\}'
+          - '\\section\{Outer\}'
+          - '\\subsection\{Inner\}'
+          - '\\subsubsection\*\{Deep\}'
+          - '\\section\*\{Zero\}'
+          - '\\subsection\*\{Zero child\}'
+        - []
+    typst:
+      ensureTypstFileRegexMatches:
+        -
+          - '^= Parent$'
+          - 'outlined:\s*false[^\[]*\[\s*Child A\s*\]'
+          - '^== Child B$'
+          - '^=== Grandchild B1$'
+          - '^== Child C$'
+          - '^= Outer$'
+          - '^== Inner$'
+          - 'outlined:\s*false[^\[]*\[\s*Deep\s*\]'
+          - 'outlined:\s*false[^\[]*\[\s*Zero\s*\]'
+          - 'outlined:\s*false[^\[]*\[\s*Zero child\s*\]'
+        - []
+---
+
+# Parent {toc-depth=1}
+
+## Child A
+
+## Child B {toc-depth=3}
+
+### Grandchild B1
+
+## Child C
+
+# Outer {toc-depth=2}
+
+## Inner
+
+### Deep
+
+# Zero {toc-depth=0}
+
+## Zero child

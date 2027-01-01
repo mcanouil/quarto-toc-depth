@@ -1,0 +1,28 @@
+---
+title: "Enabled off"
+format:
+  html:
+    toc: true
+    toc-depth: 5
+extensions:
+  toc-depth:
+    enabled: false
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      ensureFileRegexMatches:
+        -
+          - 'Body text'
+          - 'data-scroll-target="#hidden-child"'
+          - 'toc-depth="1"'
+        -
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Hidden child<'
+---
+
+## Parent {toc-depth=1}
+
+### Hidden child
+
+Body text.

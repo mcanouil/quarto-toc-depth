@@ -1,0 +1,32 @@
+---
+title: "Default negative"
+format:
+  html:
+    toc: true
+    toc-depth: 5
+extensions:
+  toc-depth:
+    default: -1
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'default: must be at least 0, got -1'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Plain<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Plain child<'
+        -
+          - 'data-scroll-target="#plain"'
+          - 'data-scroll-target="#plain-child"'
+          - 'toc-depth="'
+---
+
+## Plain
+
+### Plain child
