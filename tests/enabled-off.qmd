@@ -1,0 +1,24 @@
+---
+title: "Enabled off"
+format:
+  html:
+    toc: true
+extensions:
+  toc-depth:
+    enabled: false
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      ensureFileRegexMatches:
+        -
+          - 'href="#hidden-child"'
+          - 'toc-depth="1"'
+        -
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Hidden child<'
+---
+
+## Parent {toc-depth=1}
+
+### Hidden child

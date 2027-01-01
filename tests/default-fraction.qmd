@@ -1,0 +1,29 @@
+---
+title: "Default fraction"
+format:
+  html:
+    toc: true
+extensions:
+  toc-depth:
+    default: 1.5
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'default: must be of type "integer"'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - 'href="#plain"'
+          - 'href="#plain-child"'
+        -
+          - 'toc-depth="'
+---
+
+## Plain
+
+### Plain child

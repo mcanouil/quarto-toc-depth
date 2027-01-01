@@ -1,0 +1,25 @@
+---
+title: "Header toc-depth in Word"
+number-sections: true
+format:
+  docx: default
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    docx:
+      ensureDocxRegexMatches:
+        -
+          - '>1[. ]+Parent<'
+          - '>Child A<'
+          - '>1\.1[. ]+Child B<'
+          - '>Zero<'
+---
+
+# Parent {toc-depth=1}
+
+## Child A
+
+## Child B {toc-depth=3}
+
+# Zero {toc-depth=0}

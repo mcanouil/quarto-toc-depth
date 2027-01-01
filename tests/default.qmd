@@ -1,0 +1,35 @@
+---
+title: "Default"
+toc: true
+format:
+  html: default
+extensions:
+  toc-depth:
+    default: 1
+filters:
+  - toc-depth
+_quarto:
+  tests:
+    html:
+      ensureFileRegexMatches:
+        -
+          - 'href="#defaulted"'
+          - 'href="#override"'
+          - 'href="#override-child"'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Defaulted child<'
+          - 'class="[^"]*unlisted unnumbered[^"]*"[^>]*>Override grandchild<'
+        -
+          - 'href="#defaulted-child"'
+          - 'href="#override-grandchild"'
+          - 'toc-depth="'
+---
+
+# Defaulted
+
+## Defaulted child
+
+# Override {toc-depth=2}
+
+## Override child
+
+### Override grandchild
